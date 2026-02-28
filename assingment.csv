@@ -1,0 +1,12 @@
+,User_ID,User_Name,Join_Date,Last_Login,Monthly_Price,Watch_Hours,Favorite_Genre,Active_Devices,Profile_Count,Parental_Controls,Total_Movies_Watched,Total_Series_Watched,Country,Payment_Method,Language_Preference,Recommended_Content_Count,Average_Rating_Given,Has_Downloaded_Content,Membership_Status,Loyalty_Points,First_Device_Used,Age_Group,Primary_Watch_Time
+count,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000
+unique,,340,540,30,,,7,,,2,,,7,4,6,,,2,1,,5,5,4
+top,,Michael,4/17/2023,11/29/2024,,,Horror,,,TRUE,,,USA,PayPal,Mandarin,,,FALSE,Active,,Tablet,45-54,Late Night
+freq,,25,6,48,,,157,,,511,,,158,269,179,,,501,1000,,215,208,271
+mean,5610.521,,,,12.026,254.516,,3.046,3.46,,515.897,99.746,,,,51.482,4.0103,,,2444.217,,,
+std,2566.98922,,,,3.238702393,140.6672635,,1.429660074,1.74970325,,282.6975846,58.45223818,,,,29.32349815,0.58459016,,,1434.619603,,,
+min,1003,,,,7.99,10,,1,1,,12,1,,,,0,3,,,3,,,
+25%,3587.75,,,,7.99,136,,2,2,,273.75,48.75,,,,26,3.5,,,1251.5,,,
+50%,5694,,,,11.99,256,,3,3,,510,103,,,,52.5,4,,,2423,,,
+75%,7794.25,,,,15.99,373.25,,4,5,,770.75,150,,,,77,4.5,,,3660,,,
+max,9996,,,,15.99,500,,5,6,,1000,200,,,,100,5,,,4990,,,
